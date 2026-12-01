@@ -1,0 +1,5 @@
+grievance_id,description,department,category,district,received_at,status,reopened,repeat_indicator
+MP-SAMPLE-001,"हमारे क्षेत्र में पिछले कई दिनों से पानी नहीं आ रहा है।",Public Health Engineering,Water Supply,Indore,2026-11-25T10:30:00+05:30,Open,false,true
+MP-SAMPLE-002,"There has been no water supply in our locality for several days.",Public Health Engineering,Water Supply,Indore,2026-11-26T11:00:00+05:30,In Progress,true,true
+MP-SAMPLE-003,"Frequent power cuts are happening in our area.",Energy Department,Electricity,Ujjain,2026-11-27T09:00:00+05:30,Open,false,true
+MP-SAMPLE-004,"मेरी छात्रवृत्ति की राशि अभी तक खाते में नहीं आई है।",Department of Education,Scholarship,Bhopal,2026-11-28T14:15:00+05:30,In Progress,false,false

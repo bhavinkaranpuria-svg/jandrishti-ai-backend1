@@ -1,0 +1,2 @@
+# Optional, heavier multilingual embedding backend.
+sentence-transformers>=3.0,<6.0
